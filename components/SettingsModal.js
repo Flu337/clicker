@@ -11,8 +11,8 @@ import {
 } from "react-native";
 
 const { width, height } = Dimensions.get("window");
-const CARD_WIDTH = width * 0.75; // Ширина карточки
-const SPACING = 15; // Отступ между карточками
+const CARD_WIDTH = width * 0.75;
+const SPACING = 15;
 
 export default function SettingsModal({
   visible,
@@ -64,7 +64,7 @@ export default function SettingsModal({
           </View>
 
           <FlatList
-            data={skins} // Сюда придут только отфильтрованные скины
+            data={skins}
             renderItem={renderSkinCard}
             keyExtractor={(item) => item.id}
             horizontal={true}
@@ -72,9 +72,9 @@ export default function SettingsModal({
             snapToAlignment="center"
             snapToInterval={CARD_WIDTH + SPACING}
             decelerationRate="fast"
-            scrollEnabled={skins.length > 1} // Скролл только если скинов > 1
+            scrollEnabled={skins.length > 1}
             contentContainerStyle={{
-              paddingHorizontal: (width - CARD_WIDTH) / 2, // Центрирование
+              paddingHorizontal: (width - CARD_WIDTH) / 2,
             }}
           />
 

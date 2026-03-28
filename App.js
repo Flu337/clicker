@@ -16,7 +16,7 @@ import {
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 
-// Твои компоненты и данные
+// компоненты и данные
 import { SKINS_DATA } from "./src/data/skins";
 import FloatingText from "./components/FloatingText";
 import ShopModal from "./components/ShopModal";
@@ -36,8 +36,7 @@ export default function App() {
   const [isContactsOpen, setIsContactsOpen] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
 
-  // ЗАМЕНИ НА СВОЙ НИК
-  const TELEGRAM_USERNAME = "твой_ник";
+  const TELEGRAM_USERNAME = "HXG55HXG";
 
   const currentSkin =
     SKINS_DATA.find((s) => s.id === activeSkinId) || SKINS_DATA[0];

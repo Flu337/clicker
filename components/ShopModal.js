@@ -22,8 +22,6 @@ export default function ShopModal({
 }) {
   const renderSkinItem = ({ item }) => (
     <View style={styles.skinItem}>
-      {/* ИНТРИГА: Вместо картинки скина показываем иконку-заполнитель */}
-
       <View style={styles.skinInfo}>
         <Text style={styles.skinName}>{item.name}</Text>
         <Text style={styles.skinPrice}>{item.price.toLocaleString()} CP</Text>
@@ -71,7 +69,7 @@ export default function ShopModal({
 
           {skins.length === 0 ? (
             <View style={styles.emptyBox}>
-              <Text style={styles.emptyText}>ВСЁ КУПЛЕНО! 🔥</Text>
+              <Text style={styles.emptyText}>ВСЁ КУПЛЕНО!</Text>
               <Text style={styles.emptySubText}>Загляни в гардероб</Text>
             </View>
           ) : (
